@@ -1,0 +1,1 @@
+   Primeiro site de Portifólio, site estático e simples porém com uma boa aparência. Adicionei algumas linhas de javascript para deixar o projeto mais dinâmico. Mesmo sendo simples, deixou a desejar na responsividade, algo que ainda estou desenvolvendo em Css. 
